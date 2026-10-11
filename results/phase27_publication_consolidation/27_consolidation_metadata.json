@@ -1,0 +1,11 @@
+{
+  "phase": 27,
+  "purpose": "Final consolidation of frozen primary results, confidence intervals, calibration, explainability, transportability, and post-hoc robustness analyses.",
+  "new_models_trained": false,
+  "new_thresholds_selected": false,
+  "bootstrap_rerun": false,
+  "SHAP_rerun": false,
+  "primary_external_results_changed": false,
+  "figures_created": 10,
+  "publication_tables_created": 6
+}

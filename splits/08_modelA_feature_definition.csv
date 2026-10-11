@@ -1,0 +1,15 @@
+variable,decision,reason
+HR,include_primary,Bedside vital sign; high coverage in both hospitals
+O2Sat,include_primary,Bedside vital sign; high coverage in both hospitals
+Temp,include_primary,Clinically relevant; measured intermittently but available for nearly all patients
+SBP,include_primary,Bedside vital sign; similar coverage across hospitals
+MAP,include_primary,Bedside vital sign; good patient coverage across hospitals
+Resp,include_primary,Bedside vital sign; retained despite higher missingness in Set B
+Age,include_primary,Complete and static within patient in both hospitals
+Gender,include_primary,Complete and static within patient in both hospitals
+ICULOS,include_primary,Current ICU hour; complete and available at prediction time
+DBP,exclude_primary_sensitivity_only,Large hospital-specific missingness difference (Set A vs Set B)
+EtCO2,exclude_primary,Completely missing in Set A and mostly missing in Set B
+Unit1,exclude_primary_sensitivity_only,High and hospital-dependent missingness; may encode site/workflow
+Unit2,exclude_primary_sensitivity_only,High and hospital-dependent missingness; may encode site/workflow
+HospAdmTime,exclude_primary_context_model,Administrative/context variable rather than bedside observation

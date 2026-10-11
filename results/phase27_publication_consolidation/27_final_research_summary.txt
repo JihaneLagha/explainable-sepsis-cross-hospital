@@ -1,0 +1,25 @@
+PHASE 27 FINAL CONSOLIDATED RESEARCH SUMMARY
+
+PRIMARY MODELS
+Model A: HistGradientBoosting bedside/context model, frozen threshold 0.545.
+Model B: HistGradientBoosting full clinical model, frozen threshold 0.515.
+
+PRIMARY CROSS-HOSPITAL FINDING
+Hospital B AUROC: Model A=0.742734, Model B=0.735120.
+Hospital B AUPRC: Model A=0.066888, Model B=0.060275.
+Hospital B normalized PhysioNet utility: Model A=0.260425, Model B=0.243765.
+Hospital B septic-patient detection: Model A=0.587566, Model B=0.523643.
+Hospital B non-septic patients with any alert: Model A=0.311327, Model B=0.236823.
+Hospital B false alert episodes / 100 non-septic patient-days: Model A=42.526589, Model B=27.837345.
+
+INTERPRETATION
+The richer full-clinical model performed better within Hospital A, but the bedside/context model demonstrated better cross-hospital detection and clinical utility. Model B was more conservative on Hospital B and produced fewer false alerts.
+
+CALIBRATION
+Raw class-balanced probabilities were substantially overestimated as absolute risks. Logistic recalibration fitted on A_validation substantially improved calibration without changing model ranking or the primary frozen-model external-validation conclusions.
+
+EXPLAINABILITY / TRANSPORTABILITY
+Model A showed a relatively stable SHAP feature hierarchy across hospitals. Model B showed stronger dependence on contextual and measurement-process features, and post-hoc ablation implicated HospAdmTime as a potentially hospital-specific predictor.
+
+ROBUSTNESS
+Model A performance depended strongly on ICULOS. Pure physiology-only variants retained signal but had materially lower discrimination and utility with substantially higher alert burden.

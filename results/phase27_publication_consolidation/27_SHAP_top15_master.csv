@@ -1,0 +1,61 @@
+feature_set,cohort,feature,mean_abs_SHAP,mean_signed_SHAP,rank
+Model A - bedside,A_internal_test,ICULOS,0.3656588021745623,-0.035515605356175,1
+Model A - bedside,A_internal_test,Temp,0.2129126741043387,0.0041948720457138,2
+Model A - bedside,A_internal_test,Age,0.1984753275767815,0.0147812644193754,3
+Model A - bedside,A_internal_test,HR,0.1859919050632036,0.0035051955391537,4
+Model A - bedside,A_internal_test,Resp,0.1614670985606385,0.0199268506062759,5
+Model A - bedside,A_internal_test,SBP,0.1191590142983066,-0.0120821327266316,6
+Model A - bedside,A_internal_test,O2Sat,0.0948481908226878,0.006723775708212,7
+Model A - bedside,A_internal_test,MAP,0.0694317406220665,-0.0025323163732072,8
+Model A - bedside,A_internal_test,Gender,0.054272965739023,0.0034048680212515,9
+Model A - bedside,A_internal_test,Temp_missing,0.0484258940666862,-0.0065499738718977,10
+Model A - bedside,A_internal_test,O2Sat_missing,0.0294065076389269,-0.0009561483184333,11
+Model A - bedside,A_internal_test,Resp_missing,0.0242641755527779,0.0020024593778011,12
+Model A - bedside,A_internal_test,MAP_missing,0.0223566007925934,0.0017306336161217,13
+Model A - bedside,A_internal_test,SBP_missing,0.0199788788871789,0.0005182475927169,14
+Model A - bedside,A_internal_test,HR_missing,0.0065502531230217,0.0015531867422313,15
+Model A - bedside,B_external_test,ICULOS,0.3728910621546826,-0.0066211491712109,1
+Model A - bedside,B_external_test,HR,0.2054353957734139,-0.0168254933459256,2
+Model A - bedside,B_external_test,Temp,0.1825795559406452,-0.071413774690237,3
+Model A - bedside,B_external_test,Age,0.1755154999644769,0.0045333559913865,4
+Model A - bedside,B_external_test,Resp,0.1483100473727637,0.0080310237694093,5
+Model A - bedside,B_external_test,SBP,0.1271265652303408,-0.0464684405288073,6
+Model A - bedside,B_external_test,O2Sat,0.1013818020968699,-0.0012260700062842,7
+Model A - bedside,B_external_test,MAP,0.0789764283006708,-0.0412547927283573,8
+Model A - bedside,B_external_test,Gender,0.058090620911271,-0.0031798891662832,9
+Model A - bedside,B_external_test,Temp_missing,0.0408169544448739,-0.0051284047672832,10
+Model A - bedside,B_external_test,Resp_missing,0.0352565633125474,-0.0117927384028577,11
+Model A - bedside,B_external_test,O2Sat_missing,0.0312595895692183,-0.0032228390218124,12
+Model A - bedside,B_external_test,MAP_missing,0.0256206038894152,-0.0037189906073802,13
+Model A - bedside,B_external_test,SBP_missing,0.0154452099169893,-0.0045579239776702,14
+Model A - bedside,B_external_test,HR_missing,0.0094518255533801,0.002310976783756,15
+Model B - full clinical,A_internal_test,ICULOS,0.3779653483393076,-0.0420087247139374,1
+Model B - full clinical,A_internal_test,HospAdmTime,0.2810798744011087,-0.005784017595945,2
+Model B - full clinical,A_internal_test,FiO2,0.206128454232219,-0.0094662708312038,3
+Model B - full clinical,A_internal_test,Temp,0.19472789660914,-0.0065046173358214,4
+Model B - full clinical,A_internal_test,HR,0.1505448641536448,0.0024210021173537,5
+Model B - full clinical,A_internal_test,Resp,0.1391874231718745,0.0060365741578707,6
+Model B - full clinical,A_internal_test,Age,0.1277217730062158,0.0098922239565774,7
+Model B - full clinical,A_internal_test,Lactate,0.1049855222427236,-0.0047312764198351,8
+Model B - full clinical,A_internal_test,Glucose,0.0978337020541488,-0.001803187214203,9
+Model B - full clinical,A_internal_test,SBP,0.0968208051473676,-0.003723823544228,10
+Model B - full clinical,A_internal_test,WBC,0.0837739331796364,0.001313990590019,11
+Model B - full clinical,A_internal_test,Calcium,0.0789080003783316,-0.0010037730806914,12
+Model B - full clinical,A_internal_test,BUN,0.064246099167778,0.0045930967409445,13
+Model B - full clinical,A_internal_test,FiO2_missing,0.0637320277775283,-0.0009021788757555,14
+Model B - full clinical,A_internal_test,Hct,0.0579970045177528,-0.0056436925516596,15
+Model B - full clinical,B_external_test,ICULOS,0.4285189496867807,0.0038666742234283,1
+Model B - full clinical,B_external_test,HospAdmTime,0.3699147076253284,-0.2488969376341657,2
+Model B - full clinical,B_external_test,Temp,0.1785291395456867,-0.0633314880307321,3
+Model B - full clinical,B_external_test,FiO2,0.168254858150637,-0.1236765296329853,4
+Model B - full clinical,B_external_test,HR,0.1629876089717633,-0.0092396762027595,5
+Model B - full clinical,B_external_test,Resp,0.1283184945074861,-0.0063477154363299,6
+Model B - full clinical,B_external_test,Age,0.1121980239630018,0.0035885667206508,7
+Model B - full clinical,B_external_test,Glucose,0.1093959226111785,-0.0351217510979754,8
+Model B - full clinical,B_external_test,SBP,0.1093273204403121,-0.0460741021108371,9
+Model B - full clinical,B_external_test,Lactate,0.0997485943393326,-0.0338242716710769,10
+Model B - full clinical,B_external_test,Calcium,0.0871402226192939,0.0014195645534871,11
+Model B - full clinical,B_external_test,WBC,0.0785867813536022,-0.0051812384555489,12
+Model B - full clinical,B_external_test,BUN,0.0649493644730166,-0.0090998621740008,13
+Model B - full clinical,B_external_test,Hct,0.0588472103325668,0.0142139215236355,14
+Model B - full clinical,B_external_test,Potassium,0.0519422427130763,0.0089522855556143,15

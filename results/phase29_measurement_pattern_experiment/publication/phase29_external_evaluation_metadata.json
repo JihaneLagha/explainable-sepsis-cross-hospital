@@ -1,0 +1,28 @@
+{
+  "phase": "29.5",
+  "purpose": "Frozen-model evaluation on B_external_test",
+  "models_loaded_from": "results/phase29_measurement_pattern_experiment/training",
+  "thresholds_loaded_from": "results/phase29_measurement_pattern_experiment/training/phase29_validation_model_comparison.csv",
+  "threshold_selection_cohort": "A_validation",
+  "external_test_used_for_training": false,
+  "external_test_used_for_threshold_selection": false,
+  "models_refitted": false,
+  "thresholds_changed": false,
+  "hospital_B_loaded_or_evaluated": true,
+  "utility_parameters": {
+    "dt_early": -12,
+    "dt_optimal": -6,
+    "dt_late": 3,
+    "max_u_tp": 1.0,
+    "min_u_fn": -2.0,
+    "u_fp": -0.05,
+    "u_tn": 0.0
+  },
+  "frozen_thresholds": {
+    "A0": 0.559,
+    "A1": 0.545,
+    "A2": 0.543
+  },
+  "results_file": "results/phase29_measurement_pattern_experiment/external_evaluation/phase29_external_test_model_comparison.csv",
+  "metadata_correction_note": "Publication copy corrected to Phase 29.5 and Hospital B evaluated=true. Original execution metadata was preserved unchanged."
+}

@@ -1,0 +1,42 @@
+{
+  "phase": "29.8",
+  "purpose": "Publication table finalization and independent bootstrap verification",
+  "source_cohort": "B_external_test",
+  "variants": [
+    "A0",
+    "A1",
+    "A2"
+  ],
+  "paired_comparisons": [
+    "A1 minus A0",
+    "A2 minus A0",
+    "A2 minus A1"
+  ],
+  "bootstrap_unit": "patient",
+  "bootstrap_replicates": 500,
+  "random_seed": 42,
+  "confidence_interval": "percentile 95% CI; linear quantiles",
+  "models_refitted": false,
+  "thresholds_retuned": false,
+  "new_bootstrap_sampling_performed": false,
+  "original_experimental_outputs_modified": false,
+  "delta_t_implementation": "Uncapped elapsed time; pre-first-observation values remain NaN; separate never-observed indicators are included.",
+  "known_protocol_deviation": "The originally proposed validation-selected delta-t cap was not implemented.",
+  "incomplete_analyses": [
+    "Dedicated calibration plots/intercept/slope were not present in supplied Phase 29 outputs.",
+    "Outcome-stratified monitoring-density performance analysis was not completed."
+  ],
+  "source_files": {
+    "external_model_comparison": "external_evaluation/phase29_external_test_model_comparison.csv",
+    "bootstrap_summary": "external_bootstrap/phase29_external_bootstrap_95CI_summary.csv",
+    "bootstrap_replicates": "external_bootstrap/phase29_external_bootstrap_replicates.csv",
+    "external_evaluation_metadata": "external_evaluation/phase29_external_evaluation_metadata.json"
+  },
+  "outputs": [
+    "phase29_external_model_comparison.csv",
+    "phase29_external_paired_comparison.csv",
+    "phase29_external_evaluation_metadata.json",
+    "phase29_publication_metadata.json",
+    "phase29_08_validation_report.json"
+  ]
+}

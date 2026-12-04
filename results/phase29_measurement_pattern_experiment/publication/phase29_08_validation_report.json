@@ -1,0 +1,269 @@
+{
+  "phase": "29.8",
+  "status": "PASS",
+  "checks": {
+    "external_cohort_is_B_external_test": true,
+    "external_patient_count_is_20000": true,
+    "bootstrap_replicates_are_1_to_500": true,
+    "all_variant_metric_groups_have_500_replicates": true,
+    "all_pairwise_replicates_match_paired_model_differences": true,
+    "model_point_estimates_match_external_evaluation_table": true,
+    "pairwise_bootstrap_means_and_intervals_reproduced": true,
+    "external_metadata_corrected_in_publication_copy": true,
+    "original_inputs_modified": false
+  },
+  "bootstrap_group_counts": {
+    "A0 | AUPRC": 500,
+    "A0 | AUROC": 500,
+    "A0 | false_alert_episodes_per_100_nonseptic_patient_days": 500,
+    "A0 | nonseptic_patients_with_any_alert_rate": 500,
+    "A0 | normalized_physionet_utility": 500,
+    "A0 | precision": 500,
+    "A0 | sensitivity": 500,
+    "A0 | septic_patient_detection_rate": 500,
+    "A0 | specificity": 500,
+    "A1 | AUPRC": 500,
+    "A1 | AUROC": 500,
+    "A1 | false_alert_episodes_per_100_nonseptic_patient_days": 500,
+    "A1 | nonseptic_patients_with_any_alert_rate": 500,
+    "A1 | normalized_physionet_utility": 500,
+    "A1 | precision": 500,
+    "A1 | sensitivity": 500,
+    "A1 | septic_patient_detection_rate": 500,
+    "A1 | specificity": 500,
+    "A1 minus A0 | AUPRC": 500,
+    "A1 minus A0 | AUROC": 500,
+    "A1 minus A0 | false_alert_episodes_per_100_nonseptic_patient_days": 500,
+    "A1 minus A0 | nonseptic_patients_with_any_alert_rate": 500,
+    "A1 minus A0 | normalized_physionet_utility": 500,
+    "A1 minus A0 | precision": 500,
+    "A1 minus A0 | sensitivity": 500,
+    "A1 minus A0 | septic_patient_detection_rate": 500,
+    "A1 minus A0 | specificity": 500,
+    "A2 | AUPRC": 500,
+    "A2 | AUROC": 500,
+    "A2 | false_alert_episodes_per_100_nonseptic_patient_days": 500,
+    "A2 | nonseptic_patients_with_any_alert_rate": 500,
+    "A2 | normalized_physionet_utility": 500,
+    "A2 | precision": 500,
+    "A2 | sensitivity": 500,
+    "A2 | septic_patient_detection_rate": 500,
+    "A2 | specificity": 500,
+    "A2 minus A0 | AUPRC": 500,
+    "A2 minus A0 | AUROC": 500,
+    "A2 minus A0 | false_alert_episodes_per_100_nonseptic_patient_days": 500,
+    "A2 minus A0 | nonseptic_patients_with_any_alert_rate": 500,
+    "A2 minus A0 | normalized_physionet_utility": 500,
+    "A2 minus A0 | precision": 500,
+    "A2 minus A0 | sensitivity": 500,
+    "A2 minus A0 | septic_patient_detection_rate": 500,
+    "A2 minus A0 | specificity": 500,
+    "A2 minus A1 | AUPRC": 500,
+    "A2 minus A1 | AUROC": 500,
+    "A2 minus A1 | false_alert_episodes_per_100_nonseptic_patient_days": 500,
+    "A2 minus A1 | nonseptic_patients_with_any_alert_rate": 500,
+    "A2 minus A1 | normalized_physionet_utility": 500,
+    "A2 minus A1 | precision": 500,
+    "A2 minus A1 | sensitivity": 500,
+    "A2 minus A1 | septic_patient_detection_rate": 500,
+    "A2 minus A1 | specificity": 500
+  },
+  "pairwise_replicate_validation": [
+    {
+      "comparison": "A1 minus A0",
+      "metric": "AUROC",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 9.974659986866641e-17,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A1 minus A0",
+      "metric": "AUPRC",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.1297386637298956e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A1 minus A0",
+      "metric": "normalized_physionet_utility",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.474514954580286e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A1 minus A0",
+      "metric": "sensitivity",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.5005358067199381e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A1 minus A0",
+      "metric": "specificity",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 3.187554387107383e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A1 minus A0",
+      "metric": "precision",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.126486057212439e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A1 minus A0",
+      "metric": "septic_patient_detection_rate",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 9.93129189996722e-17,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A1 minus A0",
+      "metric": "nonseptic_patients_with_any_alert_rate",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.5265566588595902e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A1 minus A0",
+      "metric": "false_alert_episodes_per_100_nonseptic_patient_days",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.4210854715202004e-14,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A0",
+      "metric": "AUROC",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 9.8879238130678e-17,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A0",
+      "metric": "AUPRC",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.1319070680748666e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A0",
+      "metric": "normalized_physionet_utility",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.4333152720258369e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A0",
+      "metric": "sensitivity",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.5092094240998222e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A0",
+      "metric": "specificity",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 3.0704605524789486e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A0",
+      "metric": "precision",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.1232334506949826e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A0",
+      "metric": "septic_patient_detection_rate",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 9.93129189996722e-17,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A0",
+      "metric": "nonseptic_patients_with_any_alert_rate",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.491862189340054e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A0",
+      "metric": "false_alert_episodes_per_100_nonseptic_patient_days",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.4210854715202004e-14,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A1",
+      "metric": "AUROC",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 9.8879238130678e-17,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A1",
+      "metric": "AUPRC",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.1319070680748666e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A1",
+      "metric": "normalized_physionet_utility",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.5211356479971627e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A1",
+      "metric": "sensitivity",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.5048726154098802e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A1",
+      "metric": "specificity",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 3.13768108717305e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A1",
+      "metric": "precision",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.1145598333150986e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A1",
+      "metric": "septic_patient_detection_rate",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 9.985502008591496e-17,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A1",
+      "metric": "nonseptic_patients_with_any_alert_rate",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.465841337200402e-16,
+      "paired_replicates_verified": true
+    },
+    {
+      "comparison": "A2 minus A1",
+      "metric": "false_alert_episodes_per_100_nonseptic_patient_days",
+      "replicates_checked": 500,
+      "max_absolute_difference_error": 1.4238610290817633e-14,
+      "paired_replicates_verified": true
+    }
+  ],
+  "pairwise_comparisons_written": 27,
+  "bootstrap_replicates": 500,
+  "notes": [
+    "Pairwise full-cohort point estimates are calculated as differences between the original model-level full-cohort point estimates.",
+    "Pairwise confidence intervals are recomputed from the saved paired replicate differences.",
+    "Original Phase 29 source files were read only and were not overwritten."
+  ]
+}

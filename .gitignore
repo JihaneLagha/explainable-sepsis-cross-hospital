@@ -11,10 +11,21 @@ model_data_modelB/
 audit_output/
 eda_output/
 
-# Keep only final publication outputs
+# Keep only approved publication outputs
 results/*
 !results/phase27_publication_consolidation/
 !results/phase27_publication_consolidation/**
+
+# Phase 29 publication package only
+!results/phase29_measurement_pattern_experiment/
+results/phase29_measurement_pattern_experiment/*
+!results/phase29_measurement_pattern_experiment/publication/
+results/phase29_measurement_pattern_experiment/publication/*
+!results/phase29_measurement_pattern_experiment/publication/phase29_external_model_comparison.csv
+!results/phase29_measurement_pattern_experiment/publication/phase29_external_paired_comparison.csv
+!results/phase29_measurement_pattern_experiment/publication/phase29_external_evaluation_metadata.json
+!results/phase29_measurement_pattern_experiment/publication/phase29_publication_metadata.json
+!results/phase29_measurement_pattern_experiment/publication/phase29_08_validation_report.json
 
 # Serialized models / generated binary objects
 *.pkl

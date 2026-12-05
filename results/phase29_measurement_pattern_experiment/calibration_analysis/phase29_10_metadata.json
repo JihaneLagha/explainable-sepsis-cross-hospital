@@ -1,0 +1,68 @@
+{
+  "phase": "29.10",
+  "purpose": "Validation-only logistic probability recalibration diagnostics for Phase 29.9 E0-E3",
+  "calibration_method": "Unpenalized logistic recalibration: sigmoid(intercept + slope * logit(raw_probability))",
+  "calibration_fit_cohort": "A_validation",
+  "calibration_assessment_cohort": "A_validation",
+  "assessment_type": "Apparent/in-sample calibration; not an independent generalization estimate",
+  "threshold_policy": "Map each existing Phase 29.9 utility-optimal threshold through the fitted calibration function; do not re-optimize threshold",
+  "binary_decisions_preserved_when_slope_positive": true,
+  "experiments": [
+    "E0_original",
+    "E1_cap_24h",
+    "E2_cap_72h",
+    "E3_cap_p99"
+  ],
+  "validation_rows": 118499,
+  "validation_patients": 3050,
+  "validation_prevalence": 0.021628874505270086,
+  "prediction_alignment": {
+    "same_row_order": true,
+    "same_patient_hour_keys": true,
+    "same_labels": true,
+    "reference_experiment": "E0_original"
+  },
+  "internal_test_loaded": false,
+  "external_test_B_loaded": false,
+  "training_data_loaded": false,
+  "models_retrained": false,
+  "original_predictions_modified": false,
+  "original_phase29_9_outputs_modified": false,
+  "outputs": {
+    "comparison": "phase29_10_calibration_comparison.csv",
+    "parameters": "phase29_10_calibration_parameters.csv",
+    "reliability_bins": "phase29_10_reliability_bins.csv",
+    "reliability_plot": "phase29_10_reliability_diagrams.png"
+  },
+  "prediction_files": [
+    {
+      "experiment": "E0_original",
+      "source_prediction_file": "E0_original_validation_predictions.pkl.gz",
+      "source_sha256": "a69a47553a422b51d349e18ac4ed805691940164aa5ce6594fd8547b74181a4e",
+      "calibrated_prediction_file": "E0_original_calibrated_validation_predictions.pkl.gz",
+      "calibrated_prediction_sha256": "8fd3958fcbf5d30e40a85ee9e2a9eb4cacb3b207888f3e82f60cfcfdf8133555"
+    },
+    {
+      "experiment": "E1_cap_24h",
+      "source_prediction_file": "E1_cap_24h_validation_predictions.pkl.gz",
+      "source_sha256": "9b68426dee2425460f3c675e5b2f323d616414bac273c75c17efe4ade2dd5af8",
+      "calibrated_prediction_file": "E1_cap_24h_calibrated_validation_predictions.pkl.gz",
+      "calibrated_prediction_sha256": "a59321c19f53a88c1edb52ac92698c540e84ec398904be4cf61b86a9e5000607"
+    },
+    {
+      "experiment": "E2_cap_72h",
+      "source_prediction_file": "E2_cap_72h_validation_predictions.pkl.gz",
+      "source_sha256": "007948a9a229269f18100b0edab28e0963d4715207dc835bb492d7a4a5177e3a",
+      "calibrated_prediction_file": "E2_cap_72h_calibrated_validation_predictions.pkl.gz",
+      "calibrated_prediction_sha256": "7eaaf48b0e61fa79839edae1af0c31298da6e6f1ffb472a530a0f91b2723d031"
+    },
+    {
+      "experiment": "E3_cap_p99",
+      "source_prediction_file": "E3_cap_p99_validation_predictions.pkl.gz",
+      "source_sha256": "b512cd92cc96918b6d4df046d941ed6b1982b631c4861b9ff4100c6bcd9b1794",
+      "calibrated_prediction_file": "E3_cap_p99_calibrated_validation_predictions.pkl.gz",
+      "calibrated_prediction_sha256": "5d66e685585d24607170b7df50dae1b2890649199232fda17783b92dfe09965d"
+    }
+  ],
+  "interpretation_warning": "Calibration parameters and before/after calibration metrics are estimated on the same A_validation cohort. They are descriptive and optimistic; freeze the fitted mappings before any independent internal or external evaluation."
+}

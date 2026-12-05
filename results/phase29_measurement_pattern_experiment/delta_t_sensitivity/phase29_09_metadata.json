@@ -1,0 +1,91 @@
+{
+  "phase": "29.9",
+  "purpose": "Sensitivity analysis of upper caps on A2 delta-t measurement-history features",
+  "estimator": "HistGradientBoostingClassifier",
+  "estimator_parameters": {
+    "learning_rate": 0.06,
+    "max_iter": 250,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 30,
+    "l2_regularization": 1.0,
+    "random_state": 42
+  },
+  "sample_weight": "compute_sample_weight(class_weight='balanced', y=A_train labels)",
+  "threshold_selection": "Existing Phase 13 normalized PhysioNet/CinC 2019 utility on A_validation only",
+  "experiments": {
+    "E0_original": {
+      "kind": "none",
+      "description": "Original A2; no delta-t cap"
+    },
+    "E1_cap_24h": {
+      "kind": "fixed",
+      "cap": 24.0,
+      "description": "Cap delta-t at 24 hours"
+    },
+    "E2_cap_72h": {
+      "kind": "fixed",
+      "cap": 72.0,
+      "description": "Cap delta-t at 72 hours"
+    },
+    "E3_cap_p99": {
+      "kind": "p99",
+      "description": "Cap each delta-t at its A_train 99th percentile"
+    }
+  },
+  "delta_t_columns": [
+    "HR_delta_t",
+    "O2Sat_delta_t",
+    "Temp_delta_t",
+    "SBP_delta_t",
+    "MAP_delta_t",
+    "Resp_delta_t"
+  ],
+  "never_observed_columns": [
+    "HR_never_observed",
+    "O2Sat_never_observed",
+    "Temp_never_observed",
+    "SBP_never_observed",
+    "MAP_never_observed",
+    "Resp_never_observed"
+  ],
+  "never_observed_indicators_transformed": false,
+  "p99_caps_source": "A_train only",
+  "p99_caps_hours": {
+    "HR_delta_t": 3.0,
+    "O2Sat_delta_t": 7.0,
+    "Temp_delta_t": 10.0,
+    "SBP_delta_t": 17.0,
+    "MAP_delta_t": 4.0,
+    "Resp_delta_t": 6.0
+  },
+  "calibration": {
+    "brier_score": "sklearn.metrics.brier_score_loss",
+    "ece": "count-weighted absolute gap across 10 quantile bins",
+    "note": "Calibration metrics are diagnostic; no probability recalibration is performed."
+  },
+  "data": {
+    "A_train_file": "datasets/A2/phase29_A2_A_train.pkl.gz",
+    "A_validation_file": "datasets/A2/phase29_A2_A_validation.pkl.gz",
+    "A_train_sha256": "adbd523acdbd0838b07ae17117af8dbf0f244d59807379db583cff68b38d627d",
+    "A_validation_sha256": "d995c948e9daa9ab7d891113074b4a1dae6e3dae2da13d3b98345a7d45ec2c0d",
+    "train_rows": 552665,
+    "train_patients": 14235,
+    "validation_rows": 118499,
+    "validation_patients": 3050,
+    "train_validation_patient_overlap": 0
+  },
+  "internal_test_loaded": false,
+  "external_test_B_loaded": false,
+  "models_refitted_on_validation": false,
+  "phase29_3_A2_reproduction_check": {
+    "baseline_file_found": true,
+    "E0_AUROC_matches_phase29_3_A2": true,
+    "E0_AUPRC_matches_phase29_3_A2": true,
+    "E0_utility_matches_phase29_3_A2": true
+  },
+  "outputs": {
+    "comparison": "phase29_09_delta_t_sensitivity_comparison.csv",
+    "calibration_bins": "phase29_09_calibration_bins_all.csv",
+    "p99_caps": "phase29_09_training_derived_p99_caps.json"
+  }
+}

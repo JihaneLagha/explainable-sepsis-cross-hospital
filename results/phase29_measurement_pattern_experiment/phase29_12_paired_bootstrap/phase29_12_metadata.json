@@ -1,0 +1,93 @@
+{
+  "phase": "29.12",
+  "purpose": "Paired patient-level bootstrap uncertainty analysis of E0-E3",
+  "bootstrap_unit": "patient",
+  "paired_comparison": true,
+  "bootstrap_replicates_requested": 500,
+  "random_seed": 42,
+  "confidence_interval": "Percentile 95% CI",
+  "ci_quantiles": [
+    0.025,
+    0.975
+  ],
+  "comparisons": [
+    "E1_cap_24h minus E0_original",
+    "E2_cap_72h minus E0_original",
+    "E3_cap_p99 minus E0_original"
+  ],
+  "metrics": [
+    "AUROC",
+    "AUPRC",
+    "Brier",
+    "normalized_physionet_utility",
+    "sensitivity",
+    "specificity",
+    "precision",
+    "F1",
+    "septic_patient_detection_rate",
+    "nonseptic_patients_with_any_alert_rate",
+    "false_alert_episodes_per_100_nonseptic_patient_days"
+  ],
+  "probability_policy": {
+    "AUROC": "raw_probability",
+    "AUPRC": "raw_probability",
+    "Brier": "calibrated_probability",
+    "threshold_metrics": "frozen raw-threshold predictions",
+    "utility": "Phase 13 utility implementation"
+  },
+  "calibration_assessment_note": "Calibration mappings were fitted and assessed on A_validation; the frozen mappings are evaluated here on independent test cohorts.",
+  "external_cohort_limitation": "Set B was previously analysed in Phases 19-27; this is further external evaluation, not untouched confirmatory validation.",
+  "utility_parameters": {
+    "dt_early": -12,
+    "dt_optimal": -6,
+    "dt_late": 3,
+    "max_u_tp": 1.0,
+    "min_u_fn": -2.0,
+    "u_fp": -0.05,
+    "u_tn": 0.0
+  },
+  "models_retrained": false,
+  "calibration_refitted": false,
+  "thresholds_retuned": false,
+  "test_cohorts_used_for_selection": false,
+  "predictions_modified": false,
+  "input_sha256": {
+    "E0_original_A_internal_test_predictions.pkl.gz": "066e403bf976dfb414c546c1d0ebdde76ebfcc6399323cb254a047093c838e75",
+    "E1_cap_24h_A_internal_test_predictions.pkl.gz": "803b865d15416e6530e6258c2b98a02e799c4b8885fdaa0aa59531daede225c1",
+    "E2_cap_72h_A_internal_test_predictions.pkl.gz": "55601e1aa3713e46ab6fffa410c978722cbd6982abdf6908b7f9a1b37c43aaa5",
+    "E3_cap_p99_A_internal_test_predictions.pkl.gz": "7e68ba168115fb1a4273b7e9b096874db2e113fae8389e2dd55f6d515a69f43d",
+    "E0_original_B_external_test_predictions.pkl.gz": "a5e2583cb12420514e4aa13e0f7509ec8bdfe56e2988d380236ce987f646eaf1",
+    "E1_cap_24h_B_external_test_predictions.pkl.gz": "bc1999de7441385b327f21867ace6cd3d460de399eac710f36becf153364054f",
+    "E2_cap_72h_B_external_test_predictions.pkl.gz": "c906626c189201056ecef4e818b1ce282608a58adc5f589e9fe5ac12639dc03e",
+    "E3_cap_p99_B_external_test_predictions.pkl.gz": "44d4ddc9b98700fad1647b9886f009438887b1277e2bdbb2fd6bf23225347074"
+  },
+  "cohorts": {
+    "A_internal_test": {
+      "patients": 3051,
+      "rows": 119051,
+      "bootstrap_requested": 500,
+      "bootstrap_completed": 500,
+      "bootstrap_attempts": 500,
+      "alignment_passed": true,
+      "binary_decisions_preserved": true
+    },
+    "B_external_test": {
+      "patients": 20000,
+      "rows": 761995,
+      "bootstrap_requested": 500,
+      "bootstrap_completed": 500,
+      "bootstrap_attempts": 500,
+      "alignment_passed": true,
+      "binary_decisions_preserved": true
+    }
+  },
+  "elapsed_seconds": 833.96,
+  "outputs": [
+    "phase29_12_primary_metrics.csv",
+    "phase29_12_bootstrap_replicates.csv",
+    "phase29_12_model_ci.csv",
+    "phase29_12_paired_comparisons.csv",
+    "phase29_12_metadata.json",
+    "phase29_12_run_log.txt"
+  ]
+}

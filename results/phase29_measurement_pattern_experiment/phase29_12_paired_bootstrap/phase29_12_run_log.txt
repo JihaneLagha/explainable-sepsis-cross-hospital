@@ -1,0 +1,89 @@
+2026-12-05 01:43:39,078 | INFO | Loading A_internal_test
+2026-12-05 01:43:39,119 | INFO | E0_original: 119051 rows, 3051 patients
+2026-12-05 01:43:39,171 | INFO | E1_cap_24h: 119051 rows, 3051 patients
+2026-12-05 01:43:39,211 | INFO | E2_cap_72h: 119051 rows, 3051 patients
+2026-12-05 01:43:39,252 | INFO | E3_cap_p99: 119051 rows, 3051 patients
+2026-12-05 01:43:39,261 | INFO | A_internal_test: all alignment and decision checks PASS
+2026-12-05 01:43:41,338 | INFO | ===========================================================================
+2026-12-05 01:43:41,338 | INFO | BOOTSTRAP: A_internal_test
+2026-12-05 01:43:41,341 | INFO | Patients: 3051
+2026-12-05 01:43:41,382 | INFO | E0_original: AUROC=0.778499 AUPRC=0.104161 Utility=0.373913
+2026-12-05 01:43:41,414 | INFO | E1_cap_24h: AUROC=0.777847 AUPRC=0.102921 Utility=0.369804
+2026-12-05 01:43:41,459 | INFO | E2_cap_72h: AUROC=0.776678 AUPRC=0.103900 Utility=0.366975
+2026-12-05 01:43:41,498 | INFO | E3_cap_p99: AUROC=0.780147 AUPRC=0.099562 Utility=0.374240
+2026-12-05 01:43:41,674 | INFO | A_internal_test: completed 1/500 replicates
+2026-12-05 01:43:49,054 | INFO | A_internal_test: completed 50/500 replicates
+2026-12-05 01:43:56,224 | INFO | A_internal_test: completed 100/500 replicates
+2026-12-05 01:44:03,365 | INFO | A_internal_test: completed 150/500 replicates
+2026-12-05 01:44:10,496 | INFO | A_internal_test: completed 200/500 replicates
+2026-12-05 01:44:17,697 | INFO | A_internal_test: completed 250/500 replicates
+2026-12-05 01:44:24,936 | INFO | A_internal_test: completed 300/500 replicates
+2026-12-05 01:44:32,234 | INFO | A_internal_test: completed 350/500 replicates
+2026-12-05 01:44:39,419 | INFO | A_internal_test: completed 400/500 replicates
+2026-12-05 01:44:46,756 | INFO | A_internal_test: completed 450/500 replicates
+2026-12-05 01:44:54,121 | INFO | A_internal_test: completed 500/500 replicates
+2026-12-05 01:44:54,188 | INFO | Loading B_external_test
+2026-12-05 01:44:54,475 | INFO | E0_original: 761995 rows, 20000 patients
+2026-12-05 01:44:54,778 | INFO | E1_cap_24h: 761995 rows, 20000 patients
+2026-12-05 01:44:55,101 | INFO | E2_cap_72h: 761995 rows, 20000 patients
+2026-12-05 01:44:55,399 | INFO | E3_cap_p99: 761995 rows, 20000 patients
+2026-12-05 01:44:55,509 | INFO | B_external_test: all alignment and decision checks PASS
+2026-12-05 01:45:09,963 | INFO | ===========================================================================
+2026-12-05 01:45:09,963 | INFO | BOOTSTRAP: B_external_test
+2026-12-05 01:45:09,963 | INFO | Patients: 20000
+2026-12-05 01:45:10,319 | INFO | E0_original: AUROC=0.734895 AUPRC=0.067288 Utility=0.259897
+2026-12-05 01:45:10,628 | INFO | E1_cap_24h: AUROC=0.735985 AUPRC=0.065373 Utility=0.263402
+2026-12-05 01:45:10,931 | INFO | E2_cap_72h: AUROC=0.734604 AUPRC=0.065811 Utility=0.261158
+2026-12-05 01:45:11,235 | INFO | E3_cap_p99: AUROC=0.735431 AUPRC=0.065476 Utility=0.256800
+2026-12-05 01:45:12,433 | INFO | B_external_test: completed 1/500 replicates
+2026-12-05 01:46:11,917 | INFO | B_external_test: completed 50/500 replicates
+2026-12-05 01:47:12,917 | INFO | B_external_test: completed 100/500 replicates
+2026-12-05 01:48:13,793 | INFO | B_external_test: completed 150/500 replicates
+2026-12-05 01:49:14,682 | INFO | B_external_test: completed 200/500 replicates
+2026-12-05 01:50:17,193 | INFO | B_external_test: completed 250/500 replicates
+2026-12-05 01:51:20,046 | INFO | B_external_test: completed 300/500 replicates
+2026-12-05 01:54:28,445 | INFO | B_external_test: completed 350/500 replicates
+2026-12-05 01:55:30,013 | INFO | B_external_test: completed 400/500 replicates
+2026-12-05 01:56:31,493 | INFO | B_external_test: completed 450/500 replicates
+2026-12-05 01:57:32,946 | INFO | B_external_test: completed 500/500 replicates
+2026-12-05 01:57:33,038 | INFO | ===========================================================================
+2026-12-05 01:57:33,038 | INFO | PHASE 29.12 COMPLETED SUCCESSFULLY
+2026-12-05 01:57:33,038 | INFO | Output directory: C:\Users\ASUS\Desktop\Jihane CS\Jihane CS Mater\1_Fall 2026-2027 Master\2_Machine Learning-All\Project\Sepsis2019\results\phase29_measurement_pattern_experiment\phase29_12_paired_bootstrap
+2026-12-05 01:57:33,038 | INFO | Elapsed seconds: 833.96
+2026-12-05 01:57:33,038 | INFO | PAIRED COMPARISON SUMMARY
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E1_cap_24h minus E0_original | AUROC | difference=-0.000652 | 95% CI [-0.006084, 0.003722]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E1_cap_24h minus E0_original | AUPRC | difference=-0.001240 | 95% CI [-0.012780, 0.005361]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E1_cap_24h minus E0_original | Brier | difference=0.000028 | 95% CI [-0.000047, 0.000110]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E1_cap_24h minus E0_original | normalized_physionet_utility | difference=-0.004109 | 95% CI [-0.012982, 0.005068]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E1_cap_24h minus E0_original | sensitivity | difference=-0.023310 | 95% CI [-0.032138, -0.014674]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E1_cap_24h minus E0_original | specificity | difference=0.012517 | 95% CI [0.010882, 0.014110]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E2_cap_72h minus E0_original | AUROC | difference=-0.001822 | 95% CI [-0.005821, 0.001793]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E2_cap_72h minus E0_original | AUPRC | difference=-0.000260 | 95% CI [-0.009194, 0.005532]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E2_cap_72h minus E0_original | Brier | difference=0.000010 | 95% CI [-0.000058, 0.000082]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E2_cap_72h minus E0_original | normalized_physionet_utility | difference=-0.006937 | 95% CI [-0.017200, 0.002759]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E2_cap_72h minus E0_original | sensitivity | difference=-0.006993 | 95% CI [-0.017303, 0.003049]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E2_cap_72h minus E0_original | specificity | difference=0.000112 | 95% CI [-0.001326, 0.001487]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E3_cap_p99 minus E0_original | AUROC | difference=0.001648 | 95% CI [-0.003535, 0.006534]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E3_cap_p99 minus E0_original | AUPRC | difference=-0.004599 | 95% CI [-0.015495, 0.001245]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E3_cap_p99 minus E0_original | Brier | difference=0.000054 | 95% CI [-0.000018, 0.000135]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E3_cap_p99 minus E0_original | normalized_physionet_utility | difference=0.000327 | 95% CI [-0.008376, 0.010344]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E3_cap_p99 minus E0_original | sensitivity | difference=0.008936 | 95% CI [0.000184, 0.019533]
+2026-12-05 01:57:33,038 | INFO | A_internal_test | E3_cap_p99 minus E0_original | specificity | difference=-0.005924 | 95% CI [-0.007739, -0.004283]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E1_cap_24h minus E0_original | AUROC | difference=0.001090 | 95% CI [-0.001704, 0.003511]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E1_cap_24h minus E0_original | AUPRC | difference=-0.001915 | 95% CI [-0.004597, 0.000438]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E1_cap_24h minus E0_original | Brier | difference=0.000006 | 95% CI [-0.000015, 0.000029]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E1_cap_24h minus E0_original | normalized_physionet_utility | difference=0.003505 | 95% CI [-0.001784, 0.008798]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E1_cap_24h minus E0_original | sensitivity | difference=-0.016512 | 95% CI [-0.022187, -0.011207]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E1_cap_24h minus E0_original | specificity | difference=0.009695 | 95% CI [0.009232, 0.010256]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E2_cap_72h minus E0_original | AUROC | difference=-0.000292 | 95% CI [-0.002837, 0.002131]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E2_cap_72h minus E0_original | AUPRC | difference=-0.001478 | 95% CI [-0.003836, 0.000601]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E2_cap_72h minus E0_original | Brier | difference=0.000005 | 95% CI [-0.000013, 0.000026]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E2_cap_72h minus E0_original | normalized_physionet_utility | difference=0.001261 | 95% CI [-0.003274, 0.006268]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E2_cap_72h minus E0_original | sensitivity | difference=-0.004731 | 95% CI [-0.009554, 0.000143]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E2_cap_72h minus E0_original | specificity | difference=0.002990 | 95% CI [0.002470, 0.003543]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E3_cap_p99 minus E0_original | AUROC | difference=0.000535 | 95% CI [-0.001945, 0.003360]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E3_cap_p99 minus E0_original | AUPRC | difference=-0.001813 | 95% CI [-0.004344, 0.000293]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E3_cap_p99 minus E0_original | Brier | difference=0.000026 | 95% CI [0.000007, 0.000047]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E3_cap_p99 minus E0_original | normalized_physionet_utility | difference=-0.003097 | 95% CI [-0.008037, 0.002009]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E3_cap_p99 minus E0_original | sensitivity | difference=0.003896 | 95% CI [-0.001106, 0.009129]
+2026-12-05 01:57:33,038 | INFO | B_external_test | E3_cap_p99 minus E0_original | specificity | difference=-0.003317 | 95% CI [-0.003849, -0.002850]

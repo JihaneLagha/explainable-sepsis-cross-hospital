@@ -1,0 +1,8 @@
+{
+  "HR_delta_t": 3.0,
+  "O2Sat_delta_t": 7.0,
+  "Temp_delta_t": 10.0,
+  "SBP_delta_t": 17.0,
+  "MAP_delta_t": 4.0,
+  "Resp_delta_t": 6.0
+}

@@ -1,0 +1,143 @@
+{
+  "phase": "29.11",
+  "purpose": "Independent internal and external evaluation of frozen Phase 29.9 E0-E3 models using frozen Phase 29.10 logistic calibration mappings",
+  "models_retrained": false,
+  "calibration_refitted": false,
+  "thresholds_reoptimized": false,
+  "threshold_source": "Phase 29.9 A_validation utility-optimal thresholds",
+  "calibration_parameter_source": "Phase 29.10 A_validation calibration parameters",
+  "calibration_assessment_note": "Phase 29.10 calibration was fitted and assessed on A_validation; the mappings are frozen here and evaluated on independent test cohorts.",
+  "test_cohorts_used_for_fitting_or_selection": false,
+  "delta_t_transformations": {
+    "E0_original": "No transformation",
+    "E1_cap_24h": "Upper cap of 24 hours on six delta-t columns",
+    "E2_cap_72h": "Upper cap of 72 hours on six delta-t columns",
+    "E3_cap_p99": "Per-column A_train 99th percentile caps",
+    "never_observed_indicators_transformed": false,
+    "p99_caps_hours": {
+      "HR_delta_t": 3.0,
+      "O2Sat_delta_t": 7.0,
+      "Temp_delta_t": 10.0,
+      "SBP_delta_t": 17.0,
+      "MAP_delta_t": 4.0,
+      "Resp_delta_t": 6.0
+    }
+  },
+  "utility_parameters": {
+    "dt_early": -12,
+    "dt_optimal": -6,
+    "dt_late": 3,
+    "max_u_tp": 1.0,
+    "min_u_fn": -2.0,
+    "u_fp": -0.05,
+    "u_tn": 0.0
+  },
+  "frozen_thresholds": {
+    "E0_original": 0.543,
+    "E1_cap_24h": 0.5640000000000001,
+    "E2_cap_72h": 0.547,
+    "E3_cap_p99": 0.534
+  },
+  "calibration_parameters": {
+    "E0_original": {
+      "intercept": -3.5310632443792143,
+      "slope": 0.9278799695983688
+    },
+    "E1_cap_24h": {
+      "intercept": -3.533218660424922,
+      "slope": 0.924765049441426
+    },
+    "E2_cap_72h": {
+      "intercept": -3.528962504805784,
+      "slope": 0.9335345626564184
+    },
+    "E3_cap_p99": {
+      "intercept": -3.5269176402083406,
+      "slope": 0.94141057194888
+    }
+  },
+  "input_files": {
+    "phase29_9_comparison": {
+      "file": "phase29_09_delta_t_sensitivity_comparison.csv",
+      "sha256": "309deadd9242af07c079adb5932b304944662a694b13389d63a18e1a12a72cfd"
+    },
+    "phase29_10_calibration_parameters": {
+      "file": "phase29_10_calibration_parameters.csv",
+      "sha256": "348f12f58bc0a7751024bc9c519a6a4e14a7910b2fbb9128104de8c30aa9f787"
+    },
+    "phase29_9_p99_caps": {
+      "file": "phase29_09_training_derived_p99_caps.json",
+      "sha256": "b4b98ed386294bf82bb30c6c62d61123808ac48045c3361886de840bd9c14846"
+    }
+  },
+  "cohorts": {
+    "A_internal_test": {
+      "rows": 119051,
+      "patients": 3051,
+      "positive_rows": 2574,
+      "prevalence": 0.021620985963998623,
+      "dataset_file": "phase29_A2_A_internal_test.pkl.gz",
+      "dataset_sha256": "976e8d4dc112bf144a536f026ca78fd508b02db8a3ca9e123011bbf403680075"
+    },
+    "B_external_test": {
+      "rows": 761995,
+      "patients": 20000,
+      "positive_rows": 10780,
+      "prevalence": 0.014147074455869133,
+      "dataset_file": "phase29_A2_B_external_test.pkl.gz",
+      "dataset_sha256": "bd3fb4f17aa6337c2e4e905d4b01cd852034d72f554e96eacef3a351a4924d0e"
+    }
+  },
+  "prediction_files": {
+    "A_internal_test": [
+      {
+        "experiment": "E0_original",
+        "file": "E0_original_A_internal_test_predictions.pkl.gz",
+        "sha256": "066e403bf976dfb414c546c1d0ebdde76ebfcc6399323cb254a047093c838e75"
+      },
+      {
+        "experiment": "E1_cap_24h",
+        "file": "E1_cap_24h_A_internal_test_predictions.pkl.gz",
+        "sha256": "803b865d15416e6530e6258c2b98a02e799c4b8885fdaa0aa59531daede225c1"
+      },
+      {
+        "experiment": "E2_cap_72h",
+        "file": "E2_cap_72h_A_internal_test_predictions.pkl.gz",
+        "sha256": "55601e1aa3713e46ab6fffa410c978722cbd6982abdf6908b7f9a1b37c43aaa5"
+      },
+      {
+        "experiment": "E3_cap_p99",
+        "file": "E3_cap_p99_A_internal_test_predictions.pkl.gz",
+        "sha256": "7e68ba168115fb1a4273b7e9b096874db2e113fae8389e2dd55f6d515a69f43d"
+      }
+    ],
+    "B_external_test": [
+      {
+        "experiment": "E0_original",
+        "file": "E0_original_B_external_test_predictions.pkl.gz",
+        "sha256": "a5e2583cb12420514e4aa13e0f7509ec8bdfe56e2988d380236ce987f646eaf1"
+      },
+      {
+        "experiment": "E1_cap_24h",
+        "file": "E1_cap_24h_B_external_test_predictions.pkl.gz",
+        "sha256": "bc1999de7441385b327f21867ace6cd3d460de399eac710f36becf153364054f"
+      },
+      {
+        "experiment": "E2_cap_72h",
+        "file": "E2_cap_72h_B_external_test_predictions.pkl.gz",
+        "sha256": "c906626c189201056ecef4e818b1ce282608a58adc5f589e9fe5ac12639dc03e"
+      },
+      {
+        "experiment": "E3_cap_p99",
+        "file": "E3_cap_p99_B_external_test_predictions.pkl.gz",
+        "sha256": "44d4ddc9b98700fad1647b9886f009438887b1277e2bdbb2fd6bf23225347074"
+      }
+    ]
+  },
+  "outputs": {
+    "internal_comparison": "phase29_11_internal_test_comparison.csv",
+    "external_comparison": "phase29_11_external_test_comparison.csv",
+    "combined_comparison": "phase29_11_combined_comparison.csv"
+  },
+  "interpretation_warning": "The calibration mappings were estimated on A_validation. Internal and external test results are independent evaluations of those frozen mappings, but do not make the original validation calibration fit independent."
+}
